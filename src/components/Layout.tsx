@@ -1,9 +1,13 @@
-import { Link, NavLink, Outlet } from 'react-router-dom'
+import { useState } from 'react'
+import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { club, patrocinadores } from '../data'
 
 const base = import.meta.env.BASE_URL
 
 export default function Layout() {
+  const [abierto, setAbierto] = useState(false)
+  const { pathname } = useLocation()
+  const portada = pathname === '/' || pathname === ''
   const nav: [string, string][] = [
     ['/calendario', 'Calendario'],
     ['/corredores', 'Corredores'],
@@ -20,10 +24,13 @@ export default function Layout() {
       <header className="cabecera">
         <div className="contenedor cabecera__fila">
           <Link to="/" className="marca" aria-label={`${club.nombre}, inicio`}>
-            <img src={`${base}logo.png`} alt="" width="48" height="48" />
+            <img src={`${base}logo.png`} alt="" width="44" height="44" />
             <span>{club.nombreCorto}</span>
           </Link>
-          <nav aria-label="Principal">
+          <button className="burger" aria-expanded={abierto} aria-controls="menu-principal" onClick={() => setAbierto(!abierto)}>
+            {abierto ? 'Cerrar' : 'Menú'}
+          </button>
+          <nav id="menu-principal" aria-label="Principal" className={abierto ? 'abierto' : ''} onClick={() => setAbierto(false)}>
             <ul className="menu">
               {nav.map(([to, txt]) => (
                 <li key={to}><NavLink to={to}>{txt}</NavLink></li>
@@ -32,7 +39,7 @@ export default function Layout() {
           </nav>
         </div>
       </header>
-      <main id="contenido" className="contenedor" tabIndex={-1}>
+      <main id="contenido" tabIndex={-1} className={portada ? '' : 'contenedor pagina'}>
         <Outlet />
       </main>
       <footer className="pie">
