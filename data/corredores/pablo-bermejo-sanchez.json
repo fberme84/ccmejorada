@@ -1,0 +1,15 @@
+{
+  "slug": "pablo-bermejo-sanchez",
+  "nombre": "Pablo",
+  "apellidos": "Bermejo Sánchez",
+  "rama": "masculina",
+  "escuela": true,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "principiante"
+    }
+  ],
+  "fuente": "federacion-madrid-inscritos"
+}

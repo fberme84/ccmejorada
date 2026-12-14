@@ -1,0 +1,15 @@
+{
+  "slug": "marcos-garcia-gonzalez",
+  "nombre": "Marcos",
+  "apellidos": "García González",
+  "rama": "masculina",
+  "escuela": true,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "infantil"
+    }
+  ],
+  "fuente": "federacion-madrid-inscritos"
+}

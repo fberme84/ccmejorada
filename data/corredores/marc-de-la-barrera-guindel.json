@@ -1,0 +1,15 @@
+{
+  "slug": "marc-de-la-barrera-guindel",
+  "nombre": "Marc",
+  "apellidos": "De la Barrera Guindel",
+  "rama": "masculina",
+  "escuela": true,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "alevin"
+    }
+  ],
+  "fuente": "federacion-madrid-inscritos"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "hugo-sanchez-sanchez",
+  "nombre": "Hugo",
+  "apellidos": "Sánchez Sánchez",
+  "rama": "masculina",
+  "escuela": false,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "cadete"
+    }
+  ],
+  "fuente": "club"
+}

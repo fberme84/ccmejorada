@@ -1,0 +1,15 @@
+{
+  "slug": "samuel-canuelo-vazquez",
+  "nombre": "Samuel",
+  "apellidos": "Cañuelo Vázquez",
+  "rama": "masculina",
+  "escuela": true,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "principiante"
+    }
+  ],
+  "fuente": "federacion-madrid-inscritos"
+}

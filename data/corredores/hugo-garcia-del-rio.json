@@ -1,0 +1,15 @@
+{
+  "slug": "hugo-garcia-del-rio",
+  "nombre": "Hugo",
+  "apellidos": "García del Río",
+  "rama": "masculina",
+  "escuela": true,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "infantil"
+    }
+  ],
+  "fuente": "federacion-madrid-inscritos"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "manuel-escribano-arinero",
+  "nombre": "Manuel",
+  "apellidos": "Escribano Arinero",
+  "rama": "masculina",
+  "escuela": true,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "principiante"
+    }
+  ],
+  "fuente": "federacion-madrid-inscritos"
+}

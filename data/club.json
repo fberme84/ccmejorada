@@ -1,0 +1,10 @@
+{
+  "nombre": "Club Ciclista Mejorada",
+  "nombreCorto": "CC Mejorada",
+  "descripcion": "Club ciclista de Mejorada del Campo con escuela de ciclocross y MTB XCO.",
+  "email": "web@ccmejorada.es",
+  "emailProvisional": true,
+  "redes": [
+    { "red": "Instagram", "url": "https://www.instagram.com/escuelaccmejorada/" }
+  ]
+}

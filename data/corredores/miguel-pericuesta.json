@@ -1,0 +1,16 @@
+{
+  "slug": "miguel-pericuesta",
+  "nombre": "Miguel",
+  "apellidos": "Pericuesta",
+  "rama": "masculina",
+  "escuela": false,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "cadete"
+    }
+  ],
+  "fuente": "club",
+  "pendiente": "segundo apellido"
+}

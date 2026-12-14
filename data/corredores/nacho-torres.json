@@ -1,0 +1,16 @@
+{
+  "slug": "nacho-torres",
+  "nombre": "Nacho",
+  "apellidos": "Torres",
+  "rama": "masculina",
+  "escuela": false,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "cadete"
+    }
+  ],
+  "fuente": "club",
+  "pendiente": "segundo apellido y nombre completo"
+}

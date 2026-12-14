@@ -1,0 +1,15 @@
+{
+  "slug": "asier-porras-merida",
+  "nombre": "Asier",
+  "apellidos": "Porras Mérida",
+  "rama": "masculina",
+  "escuela": true,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "infantil"
+    }
+  ],
+  "fuente": "federacion-madrid-inscritos"
+}

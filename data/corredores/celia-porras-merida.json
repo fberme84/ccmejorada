@@ -1,0 +1,15 @@
+{
+  "slug": "celia-porras-merida",
+  "nombre": "Celia",
+  "apellidos": "Porras Mérida",
+  "rama": "femenina",
+  "escuela": true,
+  "publicable": true,
+  "temporadas": [
+    {
+      "temporada": "2026-2027",
+      "categoria": "alevin"
+    }
+  ],
+  "fuente": "federacion-madrid-inscritos"
+}
